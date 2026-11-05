@@ -1,6 +1,6 @@
 cask "devmachine-app" do
-  version "0.11.0"
-  sha256 "fe990933c2a14713de4fbc5dd4f0b1e1cdb564a1aeb9308d393f384178265455"
+  version "0.12.0"
+  sha256 "e88dfc88610c3d605dc58a99c607297e0d5db4ab4b7d444dd0ded411500b51e3"
 
   url "https://github.com/mydevmachine/app-releases/releases/download/v#{version}/Devmachine-#{version}.dmg"
   name "Devmachine"
