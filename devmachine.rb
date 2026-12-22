@@ -5,13 +5,13 @@
 class Devmachine < Formula
   desc "Turn a VPS into workspaces you develop in"
   homepage "https://mydevmachine.sh/"
-  version "0.28.1"
+  version "0.29.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mydevmachine/devmachine/releases/download/v0.28.1/devmachine_0.28.1_darwin_amd64.tar.gz"
-      sha256 "93600178b0f8c786916c4d7920e9bcbc38c56913e1c2b791b0da9870b0a5a3db"
+      url "https://github.com/mydevmachine/devmachine/releases/download/v0.29.0/devmachine_0.29.0_darwin_amd64.tar.gz"
+      sha256 "a1e570741c64e6f333257a1b5e3dc6f5129bb9cdcf9751bd4ffa3eed03e86351"
 
       define_method(:install) do
         bin.install "devmachine"
@@ -19,8 +19,8 @@ class Devmachine < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mydevmachine/devmachine/releases/download/v0.28.1/devmachine_0.28.1_darwin_arm64.tar.gz"
-      sha256 "46b39e7f166ade233afabf054649e47a6f53f3cd611812af6d8d23d5e28ff0ba"
+      url "https://github.com/mydevmachine/devmachine/releases/download/v0.29.0/devmachine_0.29.0_darwin_arm64.tar.gz"
+      sha256 "664e055150d14f1a246118bcfd901c7bcb1d542898d3e28e573aba2418f50eda"
 
       define_method(:install) do
         bin.install "devmachine"
@@ -31,16 +31,16 @@ class Devmachine < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mydevmachine/devmachine/releases/download/v0.28.1/devmachine_0.28.1_linux_amd64.tar.gz"
-      sha256 "e08c4cbcc3434bb728a2b78b62de4e5e3fbf1c5738b1ddf3b87c260e56086162"
+      url "https://github.com/mydevmachine/devmachine/releases/download/v0.29.0/devmachine_0.29.0_linux_amd64.tar.gz"
+      sha256 "ab9cdfa56e24826b3935a674e26338a600846325e46b8e37ad75b32ae478b621"
       define_method(:install) do
         bin.install "devmachine"
         bin.install_symlink bin/"devmachine" => "advm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mydevmachine/devmachine/releases/download/v0.28.1/devmachine_0.28.1_linux_arm64.tar.gz"
-      sha256 "bca14d752ea896bad9fcb84f68d11bfd5c129a52e7c5d33deef5f46f9e62e190"
+      url "https://github.com/mydevmachine/devmachine/releases/download/v0.29.0/devmachine_0.29.0_linux_arm64.tar.gz"
+      sha256 "b081ab330838a7c9f4aa1a96141a42229bdec0c9d98cbbae615cd1cfccf18bef"
       define_method(:install) do
         bin.install "devmachine"
         bin.install_symlink bin/"devmachine" => "advm"
